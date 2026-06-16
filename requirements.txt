@@ -1,0 +1,17 @@
+# Python 3.10+ (the codebase uses PEP 604 `X | None` type hints).
+# Pinned to lower bounds that are known-compatible; newer versions are generally fine.
+
+# Core data / classical ML
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.4          # root_mean_squared_error lives here
+pyarrow>=12.0              # parquet I/O for the DL datasets
+
+# Deep learning (track 03 only)
+torch>=2.1
+torchmetrics>=1.0
+transformers>=4.35         # DistilBERT description embeddings
+
+# Plotting / utilities
+matplotlib>=3.7
+tqdm>=4.65

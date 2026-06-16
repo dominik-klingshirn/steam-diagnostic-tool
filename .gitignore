@@ -1,0 +1,36 @@
+# --- Data & generated artifacts (regenerated locally; never committed) ---
+data/*.csv
+data/*.parquet
+!data/README.md
+**/processed_data/
+**/performance_data/
+**/runs/
+*.parquet
+*.pt
+*.pth
+.ctxsync
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# --- Tableau temp/backup files (commit the .twbx itself, not these) ---
+*.twb
+*.twbr
+*.twbx.lck
+Book*.twb
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
